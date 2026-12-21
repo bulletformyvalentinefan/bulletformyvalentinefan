@@ -1,4 +1,4 @@
-# Vicente Herrera Solis
+# Vicente Herrera
 Cloud Engineer | SRE & Backend Developer
 Chile · Ingeniería en Informática (Duoc UC)
 
