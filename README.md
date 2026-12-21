@@ -1,8 +1,8 @@
 # Vicente Herrera
-Cloud Engineer | SRE & Backend Developer
-Chile · Ingeniería en Informática (Duoc UC)
 
-Desarrollador enfocado en infraestructura Cloud, observabilidad, arquitecturas escalables y procesamiento concurrente. Operación de homelab propio de producción con despliegues automáticos (CI/CD), contenedores, redes cifradas y monitoreo.
+Security Cloud Engineer· Chile · Ingeniería en Informática (Duoc UC)
+
+Desarrollador enfocado en infraestructura Cloud, seguridad, observabilidad, arquitecturas escalables y procesamiento concurrente. Operación de homelab propio de producción con despliegues automáticos (CI/CD), contenedores, redes cifradas y monitoreo.
 
 ---
 
